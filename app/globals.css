@@ -1,21 +1,24 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F4EBBE;
+  --foreground: #75704E;
+  --accent: #CACC90;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #75704E;
+    --foreground: #F4EBBE;
+    --accent: #CACC90;
   }
 }
 
@@ -23,4 +26,117 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+
+*::-webkit-scrollbar-thumb {
+  background-color: #A7CECB;
+}
+
+::selection {
+  background: rgba(139, 166, 169, 1);
+  color: #F4EBBE;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  isolation: isolate;
+  color: white;
+}
+
+.navbar {
+  position: relative;
+  z-index: 1;
+  background-color: rgb(202 204 144 / 70%);
+  color: inherit;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+}
+
+.nav-link {
+  text-decoration: none;
+  padding: 10px;
+}
+
+.nav-link:hover {
+  background-color: var(--foreground);
+  color: var(--background);
+  border-radius: 35px;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  padding: 3rem 1rem 12rem;
+}
+
+.wavy-background {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  line-height: 0;
+}
+
+.wavy-background svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.section-divider {
+  line-height: 0;
+}
+
+.section-divider svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.section-divider svg path {
+  fill: var(--accent);
+}
+
+.hero__background {
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+  filter: blur(3px) brightness(0.7);
+  pointer-events: none;
+}
+
+.content {
+  min-height: 60vh;
+  margin-top: 0;
+  padding: 2rem 1rem 4rem;
+  background-color: var(--accent);
+  color: #635F42;
+}
+
+.next-section {
+  min-height: 60vh;
+  padding: 3rem 1rem;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #A7CECB, #8BA6A9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
