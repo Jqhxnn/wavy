@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #F4EBBE;
-  --foreground: #75704E;
-  --accent: #CACC90;
+  --background: #65AFFF;
+  --foreground: #274060;
+  --accent: #5899E2;
 }
 
 @theme inline {
@@ -16,9 +16,9 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #75704E;
-    --foreground: #F4EBBE;
-    --accent: #CACC90;
+    --background: #274060;
+    --foreground: #65AFFF;
+    --accent: #5899E2;
   }
 }
 
@@ -30,12 +30,12 @@ body {
 
 
 *::-webkit-scrollbar-thumb {
-  background-color: #A7CECB;
+  background-color: #5899E2;
 }
 
 ::selection {
-  background: rgba(139, 166, 169, 1);
-  color: #F4EBBE;
+  background: rgb(21 71 122 / 70%);
+  color: #fff;
 }
 
 .hero {
@@ -49,7 +49,7 @@ body {
 .navbar {
   position: relative;
   z-index: 1;
-  background-color: rgb(202 204 144 / 70%);
+  background-color: rgb(88 153 226 / 70%);
   color: inherit;
   padding: 1rem;
   display: flex;
@@ -89,27 +89,53 @@ body {
   right: 0;
   bottom: -1px;
   left: 0;
+  overflow: hidden;
   line-height: 0;
 }
 
 .wavy-background svg {
   display: block;
-  width: 100%;
-  height: auto;
+  width: 104%;
+  height: clamp(90px, 12vw, 180px);
+  margin-left: -2%;
+  animation: wave-drift 16s ease-in-out infinite alternate;
 }
 
 .section-divider {
+  overflow: hidden;
   line-height: 0;
 }
 
 .section-divider svg {
   display: block;
-  width: 100%;
-  height: auto;
+  width: 104%;
+  height: clamp(90px, 12vw, 180px);
+  margin-left: -2%;
+  animation: wave-drift 16s ease-in-out infinite alternate;
 }
 
 .section-divider svg path {
   fill: var(--accent);
+}
+
+.section-divider--footer svg path {
+  fill: var(--foreground);
+}
+
+@keyframes wave-drift {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-1.5%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wavy-background svg,
+  .section-divider svg {
+    animation: none;
+  }
 }
 
 .hero__background {
@@ -125,18 +151,95 @@ body {
   margin-top: 0;
   padding: 2rem 1rem 4rem;
   background-color: var(--accent);
-  color: #635F42;
+  color: #274060;
+  padding-left: 15%;
+  padding-right: 15%;
 }
 
 .next-section {
   min-height: 60vh;
   padding: 3rem 1rem;
+  padding-left: 15%;
+  padding-right: 15%;
   background-color: var(--background);
   color: var(--foreground);
 }
 
 .gradient-text {
-  background: linear-gradient(90deg, #A7CECB, #8BA6A9);
+  background: linear-gradient(90deg, #5899E2, #274060);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+.footer {
+  background-color: var(--foreground);
+  color: var(--background);
+  padding: 3rem 1.5rem 1.5rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2rem;
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  max-width: 24rem;
+}
+
+.footer-logo {
+  color: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-text {
+  margin-top: 0.75rem;
+  opacity: 0.8;
+}
+
+.footer-navigation h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.footer-navigation ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-link {
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.85;
+  transition: opacity 160ms ease;
+}
+
+.footer-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.25rem;
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
 }
