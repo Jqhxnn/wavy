@@ -28,7 +28,7 @@ export default function Home() {
           </ul>
         </nav>
         <section className="hero__content">
-          <h1 className="text-4xl font-bold text-center mt-8">Welcome to <span className="gradient-text">Wavy Template</span></h1>
+          <h1 className="text-4xl font-bold text-center mt-16">Welcome to <span className="gradient-text">Wavy Template</span></h1>
           <p className="text-center mt-4">This is a simple template with a wavy design.</p>
         </section>
         <div className="wavy-background">
