@@ -152,15 +152,15 @@ body {
   padding: 2rem 1rem 4rem;
   background-color: var(--accent);
   color: #274060;
-  padding-left: 15%;
-  padding-right: 15%;
+  padding-left: 10%;
+  padding-right: 10%;
 }
 
 .next-section {
   min-height: 60vh;
   padding: 3rem 1rem;
-  padding-left: 15%;
-  padding-right: 15%;
+  padding-left: 10%;
+  padding-right: 10%;
   background-color: var(--background);
   color: var(--foreground);
 }
