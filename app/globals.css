@@ -1,25 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #65AFFF;
-  --foreground: #274060;
+  --background: #274060;
+  --foreground: #65AFFF;
   --accent: #5899E2;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-accent: var(--accent);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #274060;
-    --foreground: #65AFFF;
-    --accent: #5899E2;
-  }
 }
 
 body {
@@ -77,7 +61,7 @@ body {
   border-radius: 35px;
 }
 
-.hero__content {
+.hero-content {
   position: relative;
   z-index: 1;
   padding: 3rem 1rem 12rem;
@@ -138,7 +122,7 @@ body {
   }
 }
 
-.hero__background {
+.hero-background {
   object-fit: cover;
   object-position: center;
   z-index: 0;
@@ -169,6 +153,26 @@ body {
   background: linear-gradient(90deg, #5899E2, #274060);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+.explore-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 0.75fr);
+  align-items: center;
+  gap: 3rem;
+}
+
+.explore-text {
+  min-width: 0;
+}
+
+.bild {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  border-radius: 25px;
+  pointer-events: none;
 }
 
 .footer {
@@ -239,6 +243,15 @@ body {
 }
 
 @media (max-width: 600px) {
+  .explore-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .bild {
+    max-height: none;
+  }
+
   .footer-content {
     grid-template-columns: 1fr;
   }

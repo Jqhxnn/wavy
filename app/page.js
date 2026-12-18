@@ -11,23 +11,23 @@ export default function Home() {
           alt=""
           fill
           priority
-          className="hero__background"
+          className="hero-background"
         />
         <nav className="navbar">
           <Link href="/">Wavy Template</Link>
           <ul>
             <li>
-              <a href="#home" className="nav-link">Home</a>
+              <a href="/" className="nav-link">Home</a>
             </li>
             <li>
-              <a href="#about" className="nav-link">About</a>
+              <a href="/test" className="nav-link">Test</a>
             </li>
             <li>
               <a href="#contact" className="nav-link">Contact</a>
             </li>
           </ul>
         </nav>
-        <section className="hero__content">
+        <section className="hero-content">
           <h1 className="text-4xl font-bold text-center mt-16">Welcome to <span className="gradient-text">Wavy Template</span></h1>
           <p className="text-center mt-4">This is a simple template with a wavy design.</p>
         </section>
@@ -38,7 +38,7 @@ export default function Home() {
         </div>
       </section>
       <section className="content" id="about">
-        <h2 className="text-3xl font-bold text-center mt-8">About This Template</h2>
+        <h2 className="text-3xl font-bold text-center mt-8">Heading 1</h2>
         <p className="text-left mt-4">
           Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
           Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
@@ -50,7 +50,7 @@ export default function Home() {
         </svg>
       </div>
       <section className="next-section" id="explore">
-        <h2 className="text-3xl font-bold text-center">More to Explore</h2>
+        <h2 className="text-3xl font-bold text-center">Heading 2</h2>
         <p className="text-left mt-4">
           Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
           Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet
@@ -70,8 +70,8 @@ export default function Home() {
           <nav className="footer-navigation" aria-label="Footer navigation">
             <h2>Explore</h2>
             <ul>
-              <li><a className="footer-link" href="#home">Home</a></li>
-              <li><a className="footer-link" href="#about">About</a></li>
+              <li><a className="footer-link" href="/">Home</a></li>
+              <li><a className="footer-link" href="/test">Test</a></li>
               <li><a className="footer-link" href="#explore">More to Explore</a></li>
               <li><a className="footer-link" href="#contact">Contact</a></li>
             </ul>
