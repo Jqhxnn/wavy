@@ -58,6 +58,7 @@ export default function Test() {
               Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet
             </p>
           </div>
+          {/* Image src https://upload.wikimedia.org/wikipedia/commons/e/ea/Wave_frequency.gif?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original */}
           <img src="/images/frequenz.gif" alt="Frequenz" className="bild" />
         </div>
       </section>
